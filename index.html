@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binayak Chaudhary | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-toggle" aria-label="Switch between light and dark theme">
+
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="#hero" aria-label="Binayak Chaudhary home">BC</a>
+
+            <nav class="site-nav" aria-label="Primary navigation">
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <label class="theme-switch" for="theme-toggle">
+                <span class="switch-track" aria-hidden="true">
+                    <span class="switch-thumb"></span>
+                </span>
+                <span class="switch-text">Theme</span>
+            </label>
+        </header>
+
+        <main>
+            <section class="hero" id="hero" aria-labelledby="hero-title">
+                <p class="eyebrow">Personal Portfolio</p>
+                <h1 id="hero-title">Binayak Chaudhary</h1>
+                <p class="hero-role">Web Developer &amp; Student</p>
+                <p class="hero-copy">
+                    I build clean, responsive web interfaces with careful structure,
+                    polished visuals, and a growing love for thoughtful user experience.
+                </p>
+                <a class="hero-button" href="#projects">View Projects</a>
+            </section>
+
+            <section class="section-block" id="skills" aria-labelledby="skills-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Toolkit</p>
+                    <h2 id="skills-title">Skills Grid</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3>HTML</h3>
+                        <p>Semantic page structure, accessible layouts, and clean content flow.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>CSS</h3>
+                        <p>Responsive grids, glassmorphism, animations, and custom properties.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>JavaScript</h3>
+                        <p>Interactive features, form handling, and dynamic front-end behavior.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section-block" id="projects" aria-labelledby="projects-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Selected Work</p>
+                    <h2 id="projects-title">Project Cards</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card glass-card">
+                        <div>
+                            <p class="project-label">Project 01</p>
+                            <h3>Restaurant Order Management System</h3>
+                        </div>
+                        <p>I will write it laterll write it later.</p>
+                        <a href="#contact" aria-label="Ask about Restaurant Order Management System">Discuss Project</a>
+                    </article>
+
+                    <article class="project-card glass-card">
+                        <div>
+                            <p class="project-label">Project 02</p>
+                            <h3>Project 2 Name</h3>
+                        </div>
+                        <p>A focused web project description will be added here soon.</p>
+                        <a href="#contact" aria-label="Ask about Project 2 Name">Discuss Project</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section-block contact-section" id="contact" aria-labelledby="contact-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Contact</p>
+                    <h2 id="contact-title">Let&apos;s Build Something</h2>
+                </div>
+
+                <form class="contact-form glass-card" action="#" method="post">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 Binayak Chaudhary.</p>
+        </footer>
+    </div>
+</body>
+</html>
