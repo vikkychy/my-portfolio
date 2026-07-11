@@ -1,119 +1,290 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Binayak Chaudhary | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binayak Chaudhary | MERN Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
+        rel="stylesheet"
+    />
+
+    <!-- Font Awesome 6 -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- ===== THIS IS THE CSS LINK – points to style.css in the same folder ===== -->
+    <link rel="stylesheet" href="style.css" />
+
 </head>
 <body>
-    <input type="checkbox" id="theme-toggle" aria-label="Switch between light and dark theme">
 
+    <!-- ===== LIQUID GLASS ORBS ===== -->
+    <div class="liquid-orbs" aria-hidden="true">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+        <div class="orb orb--3"></div>
+    </div>
+
+    <!-- ===== PAGE SHELL ===== -->
     <div class="page-shell">
+
+        <!-- ===== HEADER ===== -->
         <header class="site-header">
             <a class="brand" href="#hero" aria-label="Binayak Chaudhary home">BC</a>
-
-            <nav class="site-nav" aria-label="Primary navigation">
+            <nav class="site-nav" id="mainNav" aria-label="Primary navigation">
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
                 <a href="#contact">Contact</a>
+                <a href="#contact" class="nav-cta">Let's Talk</a>
             </nav>
-
-            <label class="theme-switch" for="theme-toggle">
-                <span class="switch-track" aria-hidden="true">
-                    <span class="switch-thumb"></span>
-                </span>
-                <span class="switch-text">Theme</span>
-            </label>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </header>
 
-        <main>
-            <section class="hero" id="hero" aria-labelledby="hero-title">
-                <p class="eyebrow">Personal Portfolio</p>
-                <h1 id="hero-title">Binayak Chaudhary</h1>
-                <p class="hero-role">Web Developer &amp; Student</p>
-                <p class="hero-copy">
-                    I build clean, responsive web interfaces with careful structure,
-                    polished visuals, and a growing love for thoughtful user experience.
-                </p>
-                <a class="hero-button" href="#projects">View Projects</a>
-            </section>
+        <!-- ===== HERO – two columns: text left, image right (large) ===== -->
+        <section class="hero" id="hero">
+            <div class="hero-row">
 
-            <section class="section-block" id="skills" aria-labelledby="skills-title">
-                <div class="section-heading">
-                    <p class="eyebrow">Toolkit</p>
-                    <h2 id="skills-title">Skills Grid</h2>
-                </div>
+                <!-- LEFT COLUMN -->
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="dot"></span>
+                        Available for collaboration
+                    </div>
 
-                <div class="skills-grid">
-                    <article class="skill-card">
-                        <h3>HTML</h3>
-                        <p>Semantic page structure, accessible layouts, and clean content flow.</p>
-                    </article>
+                    <h1>
+                        Hi, I'm <span class="highlight">Binayak</span><br />
+                        MERN Stack Developer
+                    </h1>
 
-                    <article class="skill-card">
-                        <h3>CSS</h3>
-                        <p>Responsive grids, glassmorphism, animations, and custom properties.</p>
-                    </article>
+                    <p class="hero-role">Building full‑stack experiences with React, Node &amp; MongoDB</p>
+                    <p class="hero-copy">
+                        I craft clean, performant web apps with a focus on thoughtful UX,
+                        liquid interfaces, and scalable architecture.
+                    </p>
 
-                    <article class="skill-card">
-                        <h3>JavaScript</h3>
-                        <p>Interactive features, form handling, and dynamic front-end behavior.</p>
-                    </article>
-                </div>
-            </section>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn-primary">
+                            <i class="fas fa-rocket"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn-secondary">
+                            <i class="fas fa-paper-plane"></i> Get in Touch
+                        </a>
+                    </div>
 
-            <section class="section-block" id="projects" aria-labelledby="projects-title">
-                <div class="section-heading">
-                    <p class="eyebrow">Selected Work</p>
-                    <h2 id="projects-title">Project Cards</h2>
-                </div>
-
-                <div class="projects-grid">
-                    <article class="project-card glass-card">
-                        <div>
-                            <p class="project-label">Project 01</p>
-                            <h3>Restaurant Order Management System</h3>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Projects Built</div>
                         </div>
-                        <p>I will write it laterll write it later.</p>
-                        <a href="#contact" aria-label="Ask about Restaurant Order Management System">Discuss Project</a>
-                    </article>
-
-                    <article class="project-card glass-card">
-                        <div>
-                            <p class="project-label">Project 02</p>
-                            <h3>Project 2 Name</h3>
+                        <div class="stat-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Tech Stacks</div>
                         </div>
-                        <p>A focused web project description will be added here soon.</p>
-                        <a href="#contact" aria-label="Ask about Project 2 Name">Discuss Project</a>
-                    </article>
-                </div>
-            </section>
-
-            <section class="section-block contact-section" id="contact" aria-labelledby="contact-title">
-                <div class="section-heading">
-                    <p class="eyebrow">Contact</p>
-                    <h2 id="contact-title">Let&apos;s Build Something</h2>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Responsive</div>
+                        </div>
+                    </div>
                 </div>
 
-                <form class="contact-form glass-card" action="#" method="post">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                <!-- RIGHT COLUMN – large profile image -->
+                <div class="hero-image-col">
+                    <div class="hero-avatar-large">
+                        <img src="profile2.jpeg" alt="Binayak Chaudhary profile photo" />
+                    </div>
+                </div>
 
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+        </section>
 
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+        <!-- ===== SKILLS ===== -->
+        <section class="section" id="skills">
+            <p class="section-label">⚡ Toolkit</p>
+            <h2 class="section-title">My Core Stack</h2>
+            <p class="section-desc">Technologies I work with daily to bring ideas to life.</p>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <div class="skill-icon">⚛️</div>
+                    <h3>React</h3>
+                    <p>Component‑driven UIs with hooks, context, and performance optimization.</p>
+                </article>
+                <article class="skill-card">
+                    <div class="skill-icon">🟢</div>
+                    <h3>Node.js</h3>
+                    <p>Scalable backends with Express, REST APIs, and real‑time features.</p>
+                </article>
+                <article class="skill-card">
+                    <div class="skill-icon">🍃</div>
+                    <h3>MongoDB</h3>
+                    <p>Flexible document schemas, aggregation pipelines, and Mongoose ODM.</p>
+                </article>
+                <article class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>CSS &amp; UI</h3>
+                    <p>Liquid glass, animations, responsive grids, and design systems.</p>
+                </article>
+            </div>
+        </section>
 
-                    <button type="submit">Send Message</button>
+        <!-- ===== PROJECTS ===== -->
+        <section class="section" id="projects">
+            <p class="section-label">📁 Selected Work</p>
+            <h2 class="section-title">Real Projects</h2>
+            <p class="section-desc">Full‑stack applications I've built — each with a unique challenge and solution.</p>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-top">
+                        <div class="project-icon">🍽️</div>
+                        <span class="project-tag">Full Stack</span>
+                    </div>
+                    <h3>Restaurant Order Management</h3>
+                    <p>A complete ordering system with live menu management, order tracking, and admin dashboard. Built with React, Node.js, and MongoDB.</p>
+                    <div class="project-tech">
+                        <span>React</span><span>Node.js</span><span>MongoDB</span><span>JWT</span>
+                    </div>
+                    <a href="#" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top">
+                        <div class="project-icon">🛒</div>
+                        <span class="project-tag">E‑Commerce</span>
+                    </div>
+                    <h3>Fashion Hub — Online Store</h3>
+                    <p>Full‑featured e‑commerce platform with cart, checkout, payment simulation, and product filtering. Responsive and accessible.</p>
+                    <div class="project-tech">
+                        <span>React</span><span>Redux</span><span>Node.js</span><span>MongoDB</span>
+                    </div>
+                    <a href="#" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top">
+                        <div class="project-icon">🌤️</div>
+                        <span class="project-tag">API Integration</span>
+                    </div>
+                    <h3>Weather Dashboard</h3>
+                    <p>Real‑time weather app with 7‑day forecast, location search, and interactive charts. Pulls data from OpenWeatherMap API.</p>
+                    <div class="project-tech">
+                        <span>React</span><span>Chart.js</span><span>REST API</span><span>CSS</span>
+                    </div>
+                    <a href="#" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top">
+                        <div class="project-icon">📝</div>
+                        <span class="project-tag">CMS</span>
+                    </div>
+                    <h3>Blog CMS — Content Hub</h3>
+                    <p>A lightweight content management system with markdown support, user authentication, and role‑based publishing workflows.</p>
+                    <div class="project-tech">
+                        <span>React</span><span>Express</span><span>MongoDB</span><span>JWT</span>
+                    </div>
+                    <a href="#" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top">
+                        <div class="project-icon">✅</div>
+                        <span class="project-tag">Productivity</span>
+                    </div>
+                    <h3>TaskFlow — Task Manager</h3>
+                    <p>Collaborative task management with drag‑and‑drop boards, due dates, and team assignments. Syncs with Firebase for real‑time updates.</p>
+                    <div class="project-tech">
+                        <span>React</span><span>Firebase</span><span>Drag &amp; Drop</span><span>CSS</span>
+                    </div>
+                    <a href="#" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top">
+                        <div class="project-icon">📊</div>
+                        <span class="project-tag">Analytics</span>
+                    </div>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Interactive dashboard with live data visualization, custom filters, and exportable reports. Built with React and D3.js.</p>
+                    <div class="project-tech">
+                        <span>React</span><span>D3.js</span><span>Node.js</span><span>WebSocket</span>
+                    </div>
+                    <a href="#" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="section" id="contact">
+            <p class="section-label">📬 Contact</p>
+            <h2 class="section-title">Let's Build Something</h2>
+            <p class="section-desc">Have a project in mind or just want to connect? Reach out — I'd love to hear from you.</p>
+            <div class="contact-wrap">
+                <div class="contact-info">
+                    <h3>Get in touch</h3>
+                    <p>I'm always open to new opportunities, collaborations, or just a friendly chat about tech.</p>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:vikkychy4@gmail.com">vikkychy4@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Kathmandu, Nepal</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/vikkychy" target="_blank" rel="noopener">github.com/vikkychy</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin-in"></i>
+                        <a href="https://www.linkedin.com/in/vikkychy/" target="_blank" rel="noopener">linkedin.com/in/vikkychy</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-facebook-f"></i>
+                        <a href="https://www.facebook.com/vikkychy1" target="_blank" rel="noopener">facebook.com/vikkychy1</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-x-twitter"></i>
+                        <a href="https://x.com/vikkychy4" target="_blank" rel="noopener">x.com/vikkychy4</a>
+                    </div>
+                </div>
+                <form class="contact-form" action="#" method="post" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="e.g. John Doe" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea…" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
                 </form>
-            </section>
-        </main>
+            </div>
+        </section>
 
+        <!-- ===== FOOTER ===== -->
         <footer class="site-footer">
-            <p>&copy; 2026 Binayak Chaudhary.</p>
+            <p>&copy; 2026 Binayak Chaudhary. Built with <i class="fas fa-heart" style="color: #f472b6;"></i></p>
+            <div class="footer-socials">
+                <a href="https://github.com/vikkychy" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/vikkychy/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://x.com/vikkychy4" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.facebook.com/vikkychy1" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
         </footer>
+
     </div>
+    <!-- end .page-shell -->
+
+    <!-- ===== JAVASCRIPT LINK ===== -->
+    <script src="script.js"></script>
 </body>
 </html>
